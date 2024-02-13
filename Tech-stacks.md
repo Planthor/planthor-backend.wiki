@@ -13,7 +13,7 @@
 - Background Task Scheduler - Native Background Service - Hangfire?
 - Prefer NO Automapper --- Manual mapping!
 - Swashbuckle - FluentValidation
-- Pattern: CQRS - Event Sourcing pattern --- Mediator (future)
+- Pattern: CQRS - Event Sourcing pattern - SAGA --- Mediator (future)
 - Message broker (RabbitMq - MassTransit)
 - Docker
 - K8S ? 
