@@ -24,5 +24,5 @@
 ---- Performance testing - K6
 
 - CI/CD : GithubAction --- Azure Pipeline (future)
-- Monitoring: Prometheus --- Grafana
+- Monitoring + Logging + Alerting: Prometheus --- Grafana --- Loki
 - Tracing: jaeger
