@@ -10,4 +10,6 @@ erDiagram
   GOAL ||--o{ MILESTONE : "has multiple"
   MILESTONE }|--o{ TASK : "has multiple"
   TASK }o--|| PERIOD : has
+  MILESTONE }o--|| PERIOD : has
+  GOAL }o--|| PERIOD : has
 ```
