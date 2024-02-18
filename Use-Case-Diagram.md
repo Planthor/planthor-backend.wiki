@@ -21,7 +21,7 @@ rectangle "Planthor Web App" {
 
 User --> SignIn
 User --> RememberMe
-User --> SignInWithFacebook
+SignIn <|-- SignInWithFacebook
 User --> ViewHomePage
 User --> ForgotYourPassword
 User --> ManageMyGoals
