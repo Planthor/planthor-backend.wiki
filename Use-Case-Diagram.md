@@ -1,26 +1,36 @@
 ```plantuml
 @startuml
 left to right direction
-skinparam packageStyle rect
 
 actor User as User
-actor Admin as Admin
 
-rectangle "Use Case" {
-  (View Products) as ViewProducts
-  (Add to Cart) as AddToCart
-  (Checkout) as Checkout
-  (Add Product) as AddProduct
-  (Edit Product) as EditProduct
-  (Delete Product) as DeleteProduct
+rectangle "Planthor Web App" {
+  (View Home Page) as ViewHomePage
+  (Sign in) as SignIn
+  (Remember me) as RememberMe
+  (Sign in with Facebook) as SignInWithFacebook
+  (Forgot your password) as ForgotYourPassword
+  (Manage My Goals) as ManageMyGoals
+  (View My Goals) as ViewMyGoals
+  (Create My Goal) as CreateMyGoal
+  (Update My Goal) as UpdateMyGoal
+  (Remove My Goal) as RemoveMyGoal
+  (View People Top 3/All Goals in Feed) as ViewPeopleGoalsInFeed
+  (Like People Goals in Feed) as LikePeopleGoalsInFeed
 }
 
-User --> ViewProducts
-User --> AddToCart
-User --> Checkout
+User --> SignIn
+User --> RememberMe
+User --> SignInWithFacebook
+User --> ViewHomePage
+User --> ForgotYourPassword
+User --> ManageMyGoals
+ManageMyGoals <|-- ViewMyGoals
+ManageMyGoals <|-- CreateMyGoal
+ManageMyGoals <|-- UpdateMyGoal
+ManageMyGoals <|-- RemoveMyGoal
+User --> ViewPeopleGoalsInFeed
+User --> LikePeopleGoalsInFeed
 
-Admin --> AddProduct
-Admin --> EditProduct
-Admin --> DeleteProduct
 @enduml
 ```
