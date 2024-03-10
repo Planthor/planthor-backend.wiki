@@ -1,7 +1,7 @@
 === Performance + Standard + Opensource priority
 
 - Dotnet8
-- NoSql - MongoDB (tentative) - CosmosDb (future)
+- NoSql - MongoDB - (future) CosmosDb
 - EFCore ? 
 - Lazy Loading ? Eager Loading ? Explicit Loading ?
 - TPH ? TPC ? TPT
@@ -13,16 +13,16 @@
 - Background Task Scheduler - Native Background Service - Hangfire?
 - Prefer NO Automapper --- Manual mapping!
 - Swashbuckle - FluentValidation
-- Pattern: CQRS - Event Sourcing pattern - SAGA --- Mediator (future)
+- Pattern: CQRS - Event Sourcing pattern - Mediator - (future) SAGA
 - Message broker (RabbitMq - MassTransit)
 - Docker
-- K8S ? 
+- K8S? 
 - Testing - 
 ---- Unit testing - xUnit - NSubstitute - Assertion - FluentAssertion - Fake Data Generator - AutoFixture
 ---- Integration testing - WebApplicationFactory - .NET Aspire?
 ---- E2E - Playwright
 ---- Performance testing - K6
 
-- CI/CD : GithubAction --- Azure Pipeline (future)
+- CI/CD: GithubAction --- Azure Pipeline (future)
 - Monitoring + Logging + Alerting: Prometheus --- Grafana --- Loki
 - Tracing: jaeger
